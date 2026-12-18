@@ -1,0 +1,17 @@
+{
+  "name": "api-circuit-breaker-bulkhead",
+  "displayName": "Resilience Patterns with Timeouts, Circuit Breakers, and Bulkheads (Mẫu Chịu lỗi với Timeouts, Circuit Breakers và Bulkheads)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-circuit-breaker-bulkhead",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Resilience Patterns with Timeouts, Circuit Breakers, and Bulkheads | Mẫu Chịu lỗi với Timeouts, Circuit Breakers và Bulkheads - Ngăn chặn lỗi dây chuyền trong hệ thống phân tán bằng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-circuit-breaker-bulkhead (Mẫu Chịu lỗi với Timeouts, Circuit Breakers và Bulkheads) to my current task",
+    "Validate inputs and checklist for api-circuit-breaker-bulkhead"
+  ]
+}
